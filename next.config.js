@@ -1,12 +1,17 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
   images: {
+    unoptimized: true,
     remotePatterns: [
-      { protocol: "https", hostname: "**" }
+      {
+        protocol: "https",
+        hostname: "**",
+      },
     ],
     dangerouslyAllowSVG: true,
-    contentDispositionType: "attachment"
-  }
+    contentDispositionType: "attachment",
+  },
 };
 
 module.exports = nextConfig;
